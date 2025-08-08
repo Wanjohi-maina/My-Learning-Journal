@@ -1,0 +1,273 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Layout */
+html, 
+body {
+    font-family: "Source Sans 3", sans-serif;
+   
+}
+main {
+    background-color: #FFFFFF;
+}
+.logo {
+    width: 80%;
+}
+.nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1em 1.5em;
+    min-height: 3.75em;
+    background-color: #FFFFFF;
+    
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2em;
+}
+.nav-bar ul a {
+    text-decoration: none;
+    color: #090909;
+    font-weight: 600; 
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+.nav-bar ul a:hover, 
+.nav-bar ul a:focus {
+    color: rgb(206, 70, 70);
+}
+.hero-section {
+    background-image: url("/images/article-image-hero.png");
+    background-size: cover;
+    background-position: center;
+    color: #FFFFFF;
+    background-repeat: no-repeat;
+    padding: 1.5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: start;
+    min-height: 18.5em;
+    gap: 0.5em;
+
+}
+.hero-link {
+    display: block;
+    text-decoration: none;
+}
+h1 {
+    font-size: 2rem;
+    line-height: 1.1;
+    font-weight: bold;
+    
+} 
+time {
+    text-transform: uppercase;
+}
+.hero-time {
+   font-size: 0.75rem;
+}
+
+/*Blog.html article section */
+.blog-article, 
+.aboutMe-section {
+   padding: 1.5em;
+}
+
+.blog-color {
+    color: #151515;
+}
+.bold {
+    font-weight: bold;
+
+} 
+.recent-post {
+    text-align: center;
+    font-size: 1rem;
+    color: #000000;
+    margin-bottom: -1.25em;
+}
+
+.margin {
+    margin: 1.875em 0;
+}
+
+.blog-article-section,
+.aboutMe-hero,
+.blog-paragraph {
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-article-section {
+     gap: 0.5em;
+}
+.blog-paragraph {
+    gap: 1.25em;
+}
+
+/* AboutMe section */
+
+.avatar {
+    border-radius: 50%;
+    width: 182px;
+    height: 182px;
+}
+.aboutMe-hero {
+    /* gap: 1em; */
+    margin-bottom: 2.5em;
+}
+.aboutMe-title {
+    font-size: 2.125rem;
+    line-height: 1;
+    margin: 0.47em 0;
+}
+
+/* Blogs section */
+.blogs-section {
+    display: grid;
+    grid-column: 1fr ;
+    gap: 1.5em;
+    padding: 1.5em;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    align-items: start;
+}
+.blog {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    row-gap: 0.4em;
+    margin-top: 1em;
+}
+
+.blog-img {
+    width: 100%;
+    border-radius: 4px;
+    
+}
+.blog-time {
+    font-size: 0.875rem;
+    color: #000000;
+    margin-top: 0.5em;
+}
+.blog-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #141414;
+}
+.blog-text {
+    color: #505050;
+}
+.view-more-btn {
+    display: block;
+    margin: 0 auto 2em;
+    font-weight: bold;
+    font-size: 1rem;
+    border: none;
+    background-color: #FFFFFF;
+    color: #000000;
+    text-decoration: underline;
+    font-style: inherit;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #202020;
+    font-size: 0.75rem;
+    width: 100%;
+    padding: 2.5em 0;
+
+}
+.foot-title {
+    color: #ECECEC;
+    font-weight: bold;
+}
+.foot-copyright {
+    color: #D7D7D7;
+}
+
+/* Media Queries */
+@media (min-width: 768px){
+    main {
+        background-color: #fafafa;
+    }
+     .logo {
+        width: 100%;
+     }
+     .nav-bar {
+        padding: 1.5em 3em;
+        max-height: 80px;
+     }
+     .nav-bar ul a, 
+     .hero-time {
+        font-size: 1rem;
+     }
+     .hero-section {
+        background-image: url("/images/article-image.png");
+        min-height: 100vh;
+        padding: 4em 3em;
+     }
+     
+     h1 {
+        font-size: 2.5rem;
+     }
+     .hero-paragraph {
+        width: 55%;
+     }
+     .blogs-section {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2em;
+     }
+     .blogs-section, 
+     .blog-article,
+     .aboutMe-section {
+        padding: 3em;
+     }
+     .hero-title {
+        font-size: 2.25rem;
+     }
+     .blog-article-section {
+        padding: 1em 4.5em 0;
+        gap: 1em;
+     }
+     
+     .blog-paragraph {
+        padding: 0 4.5em;
+     }
+     .font, 
+     .recent-post {
+        font-size: 1.5rem;
+     }
+    .recent-post {
+        margin-bottom: -1.67em;
+    }
+     .para-article {
+        font-size: 1.125rem;
+     }
+   .aboutMe-hero {
+    flex-direction: row;
+    align-items: center;
+    gap: 2em;
+   }
+   .aboutMe-details {
+    padding-right:  4.5em;
+   }
+   .aboutMe-title {
+    font-size: 2.25rem;
+    margin-bottom: 0.22em;
+   }
+   .aboutMe-font {
+    font-size: 1.25rem;
+   }
+}
